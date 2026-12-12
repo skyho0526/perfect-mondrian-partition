@@ -1,0 +1,34 @@
+WARNING: Sandbox disabled, this run is not trustworthy.
+Resolving dependencies
+Building Challenge
+⚠ [18250/18252] Built Challenge (2.4s)
+warning: Challenge.lean:55:8: declaration uses `sorry`
+warning: Challenge.lean:61:8: declaration uses `sorry`
+Build completed successfully (18252 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, Mondrian.exists_perfect_partition_42, Mondrian.exists_perfect_partition, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Challenge
+Building Solution
+✔ [18250/18258] Built PerfectMondrian.Defs (3.6s)
+✔ [18252/18258] Built PerfectMondrian.Final (4.1s)
+✔ [18254/18258] Built PerfectMondrian (2.3s)
+✔ [18256/18258] Built Solution (2.3s)
+Build completed successfully (18258 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, Mondrian.exists_perfect_partition_42, Mondrian.exists_perfect_partition, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Solution
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+[anonymous]:thmDecl _private.PerfectMondrian.Final.0.Mondrian.example_grid_covered._proof_1_1: lean4lean took 1152
+checked 17723 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 17722 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 17722 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!
