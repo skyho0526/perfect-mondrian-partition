@@ -43,7 +43,7 @@ The 42 rectangles are written out in `PerfectMondrian/Final.lean` (`exampleRects
 ## Status and honesty notes
 
 - The construction was found by a language-model agent (OpenAI GPT-6.3 Astra) with its own search
-  scripts; the Lean proof was written by another agent (GPT-6.1 Terra); the runs were directed by the
+  scripts, described in [SEARCH.md](SEARCH.md) (not part of the proof); the Lean proof was written by another agent (GPT-6.1 Terra); the runs were directed by the
   submitter and orchestrated from Claude Code. See `formalization.yaml`.
 - The proof has no `sorry` and uses only `propext`, `Classical.choice`, `Quot.sound`. It was checked
   with `lake comparator --paranoid --inadvisably-no-sandbox` (Lean 4.36.0), run locally without the
