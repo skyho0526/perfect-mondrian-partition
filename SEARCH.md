@@ -75,6 +75,13 @@ It needs only Python 3, runs in a temporary directory, and takes well under a se
 three scripts, compares the output with `search/expected/` (apart from timing columns), and compares the
 rectangles with the Lean file. On the author's machine it reproduced the recorded files exactly.
 
+## 5. Logs of the run
+
+`logs/` holds the records of the agent run that found the example: a readable transcript of all 43 shell
+commands and 8 status messages, the raw event stream, the instruction given to the agent, its own final
+report, and two model referee reports (`logs/README.md` lists them). The raw chain of thought was not
+saved, so the design of the search cannot be read off the logs; they show what the agent ran, not why.
+
 ## What is not claimed
 
 * The search is not claimed to be exhaustive, and 42 pieces or this side length is not claimed to be
